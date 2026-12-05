@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seasonal coffee, fresh pastries, and a quiet corner at Juniper & Grain.">
+  <title>Juniper & Grain — Coffee & Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">juniper <span>&</span> grain</a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+      <span class="menu-toggle-label">Menu</span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">Good mornings start here</p>
+      <h1>A slower kind<br>of <em>morning.</em></h1>
+      <p class="hero-copy">Seasonal coffee, warm bread, and a little room to breathe.</p>
+      <a class="button" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <p class="eyebrow">Made fresh, served with care</p>
+      <h2>Today at the counter</h2>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <p class="menu-category">Coffee</p>
+          <h3>Maple oat latte</h3>
+          <p>Espresso, steamed oat milk, and a touch of maple.</p>
+          <span class="price">$5.50</span>
+        </article>
+
+        <article class="menu-card">
+          <p class="menu-category">Bakery</p>
+          <h3>Brown butter bun</h3>
+          <p>Soft, golden, and finished with a little flaky salt.</p>
+          <span class="price">$4.00</span>
+        </article>
+
+        <article class="menu-card">
+          <p class="menu-category">Lunch</p>
+          <h3>Garden toast</h3>
+          <p>Rye toast, whipped ricotta, greens, and lemon.</p>
+          <span class="price">$11.00</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="story" class="story-section">
+      <p class="eyebrow">A neighborhood kind of place</p>
+      <h2>Made for your<br>everyday <em>rituals.</em></h2>
+      <p>We’re a small neighborhood café that believes good things take time: carefully brewed coffee, bread made each morning, and conversations without a rush.</p>
+    </section>
+
+    <section id="visit" class="visit-section">
+      <div>
+        <p class="eyebrow">Come on in</p>
+        <h2>Your table<br>is waiting.</h2>
+      </div>
+      <div class="visit-details">
+        <p><strong>Find us</strong><br>24 Willow Street<br>Brooklyn, NY</p>
+        <p><strong>Opening hours</strong><br>Mon–Fri, 7am–4pm<br>Sat–Sun, 8am–3pm</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#home">juniper <span>&</span> grain</a>
+    <p>Good coffee. Good company. Every day.</p>
+  </footer>
+</body>
+</html>
